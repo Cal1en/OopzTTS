@@ -1,0 +1,26 @@
+OopzTTS  /  Windows x64  /  v0.1.1
+
+01    将整个文件夹解压到可写位置，再双击 OopzTTS.exe。
+      保留 _internal、portable.flag 和 licenses。请勿直接在压缩包内运行。
+
+02    输入文字按回车朗读。按 Shift + Enter 换行。
+      在 Oopz 的伴奏 → 更多音源中选择 OopzTTS。
+      若列表没有出现，先朗读一段文字，再打开列表。
+      连接后试听和校准也可能传入频道，请先调低音量。
+
+03    音效库初始为空。可以拖入 MP3、WAV 或 MP4。
+      在音效的编辑窗口录制组合，如按住 O 再点小键盘 1。
+      设置页可单独录制暂停和停止组合。停止会取消准备并清空队列。
+
+04    晓晓等在线音色需要将文字发给 Microsoft。
+      离线可使用系统中文语音，或预先下载可选的 Kokoro 模型。
+      详见 PRIVACY.md、DISCLAIMER.md 及 THIRD_PARTY_NOTICES.md。
+
+05    首次运行后，数据保存在本程序旁边的 data 目录。
+      升级前请先退出并备份 data 和自定义音效库。
+      分享时请只发送原始发行包。
+
+使用说明、源代码与问题反馈
+https://github.com/Cal1en/OopzTTS
+
+Copyright (c) 2026 Cal1en  /  MIT + NO CLAUDE License (MITNC-1.0)
